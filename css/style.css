@@ -225,18 +225,52 @@ header nav ul li a{
   color: var(--dark-brown );
 }
 
-table{
-   border-collapse: collapse;
-   width: 800px;
+table {
+  width: 90%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 25px; /* First image uses a subtle ~10px–12px curve, not 55px */
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean sans-serif font */
+  font-size: 15px;
+  color: #333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05); /* Subtle lift against the cream page */
 }
- 
-table thead{
-  background-color: var(--dark-brown);
-  outline:none;
-  color:var(--normal-white);
-  padding: 20px;
+
+/* Header Styling */
+thead {
+  background-color: #6b3e1f; /* Rich coffee brown */
+  color: #ffffff;
 }
-table thead tr th{
-  outline:none;
-  border:none;
+
+th {
+  padding: 16px 24px; /* Adds breathing room inside the header */
+  text-align: left;   /* Aligns headers with the left-aligned text below */
+  font-weight: 600;
+}
+
+/* Row & Cell Styling */
+td {
+  padding: 16px 24px; /* Adds generous vertical and horizontal spacing */
+}
+
+/* Bold the first column (Item names) */
+tbody td:first-child {
+  font-weight: 600;
+  color: #2c2c2c;
+}
+
+/* Right-align the last column (Price) */
+th:last-child,
+td:last-child {
+  text-align: right;
+}
+
+/* Alternating Row Colors */
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f6efe6; /* Soft warm beige/cream */
 }
